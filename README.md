@@ -223,6 +223,40 @@ Every binding can be changed under **Controls**.
 
 ---
 
+## Run locally
+
+### Prerequisites
+- [Node.js](https://nodejs.org/) (v20 or newer) and `npm`
+
+### Steps
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Adityakari090/AK-GAMING---A-F1-CAR-SIMULATOR-.git
+   cd AK-GAMING---A-F1-CAR-SIMULATOR-
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server**
+   ```bash
+   npm run dev
+   ```
+
+4. **Open the simulator**
+   Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+5. **Optional: typecheck & production build**
+   ```bash
+   npm run typecheck   # TypeScript check
+   npm run build       # static export into ./out
+   ```
+
+---
+
 ## Development
 
 ```bash
